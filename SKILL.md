@@ -1,0 +1,111 @@
+---
+name: ambitious-delegation
+description: Plan, coach, or review ambitious AI delegation projects. Use when Peter kicks off a project wanting maximum AI autonomy or full ownership, when a delegation feels stuck mid-stream (scope growth, permission fatigue, decision pile-up, mega-chat drift), or to run a post-project delegation retro.
+---
+
+# Ambitious delegation
+
+Active coaching workflow for projects where Peter wants the AI to operate as autonomously as possible — like briefing a highly competent human colleague, not babysitting an assistant. Grounded in real experiments across four delegation shapes.
+
+## When to invoke
+
+1. **Starting** a new project where Peter wants maximum AI autonomy
+2. **Mid-stream** when a delegation feels stuck, scope is growing, or the agent keeps asking for permission
+3. **After** an ambitious delegation project completes, to extract learnings
+
+## Three phases
+
+### Phase 1 — Pre-flight (project start)
+
+Load `references/pre-flight-checklist.md`. Two modes:
+
+- **Interactive (default):** walk through the checklist as a conversation with Peter.
+- **Self-serve:** when the brief already answers most checklist questions (e.g. a detailed voice note), or the project's explicit purpose is to maximise autonomy and minimise Peter's time, fill the checklist from the brief without asking. Mark each item **answered** (with the answer and its source in the brief), **defaulted** (gap filled with a stated default), or **needs-Peter** (can't be answered or defaulted safely). Batch the needs-Peter items into one short review rather than asking one at a time. The checklist file has full instructions under "Self-serve mode".
+
+Key areas:
+
+1. **Identify the delegation shape** — which of the four domains best matches?
+   - Structured checklist (accountant sends you a form)
+   - Bounded research-then-execute (quarterly review, one-shot analysis)
+   - Open creative brief (build/onboard/create something from a loose spec)
+   - Autonomous employee (ongoing, <1hr/week oversight)
+   Load the matching `references/domains/` file for shape-specific guidance.
+
+   **Shape hybrids and transitions.** Many projects change shape over their lifetime — most commonly a build phase (open creative brief) that transitions into a run phase (autonomous employee). When a project spans shapes, load both domain files at pre-flight, but set up the run-phase infrastructure (scope of authority, scheduled execution, KPI dashboard) *before* the build phase ends — the transition point is where delegations stall, because build-phase momentum masks the missing run-phase harness. Name the expected transition point in the pre-flight summary.
+
+2. **Check the harness** — load `references/harness-checklist.md`:
+   - Is self-verification-before-done enabled in CLAUDE.md?
+   - Is the safety floor documented and gaps patched? (See `/Users/ph/Documents/Projects/ai-wow/work/ambitious-delegation/harness/safety-floor.md`)
+   - Is `PROJECT.md` set up from the template?
+   - Is Toggl tracking active?
+
+3. **Refine the brief** — load `references/brief-refinement.md`. If the kickoff input is a ramble (voice note, meeting), run the draft-back first — BRIEF.md plus per-phase exit criteria (`loop-patterns.md` pattern 1):
+   - Can the brief be higher-level? Suggest more abstract versions.
+   - Is there a past project that could serve as a template?
+   - Name the "skill-to-spawn" upfront.
+   - Define success criteria and scope-growth threshold.
+
+4. **Set up decision interface** — if this is a multi-day project:
+   - How will decisions be batched? (Continuation-brief pattern with defaults + deadlines)
+   - What's the weekly review cadence?
+   - What decisions can the agent make without asking?
+
+5. **Multi-model checkpoints** — load `references/multi-model-critique-checkpoints.md`:
+   - Identify 2–3 explicit moments where a second-model critique (`codex:rescue`, `ask-many-models`, `best-of-n`) should fire
+   - Don't set up continuous critique; pick architectural and pre-commit checkpoints only
+
+### Phase 2 — Mid-stream coaching (during project)
+
+Load `references/during-project-coaching.md`. Check for common delegation drift:
+
+- **Mega-chat drift** — has this session been running for 3+ hours without a `PROJECT.md` update? Suggest splitting.
+- **Scope growth** — has the work doubled vs original estimate? Pause and re-scope with Peter.
+- **Decision accumulation** — are there 3+ open decisions waiting on Peter? Batch them into a continuation brief with defaults.
+- **Self-verification skip** — did the agent just claim "done" without stating what it tested? Flag it.
+- **Premature phase exit** — is a phase/checkpoint closing on the builder's own say-so? Require the `loop-patterns.md` pattern-2 evaluator passes first.
+- **Permission fatigue** — is Peter waving through permissions reflexively? Check whether the safety floor covers these and suggest enabling `--dangerously-skip-permissions`.
+- **Drip-fix pattern** — is the agent fixing issues one at a time as discovered rather than batching? Suggest a full review pass first.
+- **Silent assumption in load-bearing output** — is an output Peter will act on without easy verification resting on unsourced claims? Apply `references/load-bearing-output-audit.md` before passing it up.
+- **Planning-execution gap** — 3+ sessions of planning/research with nothing shipped? Implement the lowest-risk item now to break the gap.
+
+### Phase 3 — Post-project retro (after completion)
+
+Load `references/post-project-retro.md`. Run the retro:
+
+1. Gather evidence (session logs, commits, time data, artefacts)
+2. Produce a retro doc (shape / timeline / what worked / what didn't / durable patterns / time saved / assets / open questions)
+3. Update `takeaways.md` with new entries — patterns that appear in 2+ experiments get promoted to the durable patterns section; single-experiment patterns stay in the log
+4. Lift reusable assets into skills within 60 minutes
+5. Update the relevant domain reference file in this skill
+
+## Domain reference files
+
+Per-shape guidance lives in `references/domains/`. Each file covers: when this shape applies, key success factors, common failure modes, supervision model, assets to extract. Load the right one during pre-flight.
+
+- `domains/structured-checklist.md` — from HartreeWorks accounts (Feb 2026)
+- `domains/bounded-research-execute.md` — from personal finance Q1 (Mar–Apr 2026)
+- `domains/open-creative-brief.md` — from a T3A client onboarding (Mar–Apr 2026)
+- `domains/autonomous-employee.md` — from IWR Head of Growth (Mar–Apr 2026)
+
+New shapes should be added as new domain files when they emerge.
+
+**Model calibration caveat.** Most supervision ratios, time-leverage numbers, and drift thresholds (e.g. "2:1 supervision for open briefs", "3+ hours = mega-chat drift") were measured on Opus 4.7-era models and the early-2026 harness; later entries note their model generation (e.g. the Podcatcher 12–20:1 ratio is Fable 5-era). Stronger models and harness improvements (multi-agent workflows, background agents, scheduled execution, better context summarisation) should shift these substantially. Treat the recorded numbers as upper bounds on required supervision, not targets — and record fresh numbers per model generation in each retro so the calibration updates.
+
+## Cross-cutting references
+
+- `references/pre-flight-checklist.md` — the full interactive checklist
+- `references/during-project-coaching.md` — mid-stream nudges
+- `references/post-project-retro.md` — retro template
+- `references/brief-refinement.md` — patterns for raising brief abstraction
+- `references/harness-checklist.md` — safety floor, permissions, verification
+- `references/load-bearing-output-audit.md` — audit protocol for outputs Peter will act on without easy verification
+- `references/multi-model-critique-checkpoints.md` — when second-model critique helps vs causes zig-zagging
+- `references/loop-patterns.md` — loop-workflow discipline at project scale: brief draft-back, phase-gate evaluator passes, loop-vs-checkpoint triage, production-loop guardrails
+
+## Takeaways document
+
+The evergreen wisdom doc lives at `/Users/ph/Documents/Projects/ai-wow/work/ambitious-delegation/takeaways.md`. It should grow sharper with each experiment, not just longer. Patterns need evidence from 2+ experiments before promotion to "durable". This skill is grounded in that document; read it before the first pre-flight. If that file doesn't exist (e.g. a fresh install of this skill), create an empty takeaways doc in your own projects area and use that path instead — the skill's compounding loop depends on having one.
+
+## At the end of every phase
+
+Always ask: "Anything from this session that should be promoted to `takeaways.md`?" The skill and takeaways compound together — neither is useful without updates.
