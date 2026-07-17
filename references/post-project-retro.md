@@ -1,6 +1,6 @@
 # Post-project retro template
 
-Run this after completing an ambitious-delegation project. Goal: extract durable patterns, update takeaways.md, lift reusable assets.
+Run this after completing a high-autonomy delegation project. Goal: extract durable patterns, update takeaways.md, lift reusable assets.
 
 ## When to run
 
@@ -9,13 +9,13 @@ Run this after completing an ambitious-delegation project. Goal: extract durable
 
 ## Retro structure
 
-Write to `/Users/ph/Documents/Projects/ai-wow/work/ambitious-delegation/<project-slug>/retro.md`.
+Write to `<project-root>/retro.md`. If the legacy `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/<project-slug>/` workspace exists, it may remain the project root; otherwise use the current project folder or another projects area owned by the project owner.
 
 ### Required sections
 
 1. **Shape** — one paragraph. What kind of delegation was this? Which of the four shapes? How did it differ from prior experiments?
 
-2. **Timeline** — condensed table: date | sessions | what happened | mode (Peter-did / supervised / AI-autonomous)
+2. **Timeline** — condensed table: date | sessions | what happened | mode (owner-did / supervised / AI-autonomous)
 
 3. **What worked** — 5–7 bullets. Focus on **transferable patterns**, not just "it worked". What would apply to the next project regardless of domain?
 
@@ -23,11 +23,11 @@ Write to `/Users/ph/Documents/Projects/ai-wow/work/ambitious-delegation/<project
 
 5. **Durable patterns** — the most important section. 4–6 patterns that generalise. For each: pattern name, one-sentence rule, evidence from this project.
 
-6. **Time saved estimate** — rough: what would this have taken Peter manually? What did it actually take? Express as a ratio. **Record the model and harness generation** (e.g. "Opus 4.7, pre-Workflow harness" / "Fable 5, mid-2026 harness") — ratios are only comparable within a generation, and the calibration caveat in SKILL.md depends on these being logged.
+6. **Time saved estimate** — rough: what would this have taken the project owner manually? What did it actually take? Express as a ratio. **Record the model and harness generation** (e.g. "Opus 4.7, pre-Workflow harness" / "Fable 5, mid-2026 harness") — ratios are only comparable within a generation, and the calibration caveat in SKILL.md depends on these being logged.
 
 7. **Assets produced** — table of reusable artefacts with paths.
 
-8. **Open questions for Peter** — 2–3 things the retro can't answer.
+8. **Open questions for the project owner** — 2–3 things the retro can't answer.
 
 ### Optional sections
 

@@ -14,18 +14,23 @@ Mid-stream checks to catch common delegation drift. Load this when the user says
 **Nudge:** "This has grown beyond the original brief. Should we pause and re-scope? Options: split into two projects, timebox the new scope, or defer it."
 **Evidence:** Finance review grew from 4 sessions to 44 without explicit re-scoping.
 
+### Frame drift or solution lock-in
+**Signal:** the agent has silently changed the problem it is solving, or new evidence undermines the proposed solution but the agent keeps executing it.
+**Nudge (to yourself):** stop direction-dependent work. Inventory the edits, outputs, and external actions affected by the questionable frame; quarantine unreviewed outputs from further use; and state what can be safely reversed, without rolling anything back destructively or silently. Draft back the desired outcome, evidence, revised problem or opportunity hypothesis, current solution, alternatives, trade-offs, and recommendation. Ask the project owner to confirm the framing and containment plan before changing direction or continuing the challenged approach.
+**Why:** autonomous diagnosis is cheap; extensive execution against the wrong diagnosis is not. The agent may surface a reframe but must not adopt it silently.
+
 ### Decision accumulation
-**Signal:** 3+ open decisions are waiting on Peter.
+**Signal:** 3+ open decisions are waiting on the project owner.
 **Nudge:** "There are N decisions waiting on you. Want me to batch them into a continuation brief with recommended defaults? You can approve in 10 minutes instead of N separate conversations."
 **Evidence:** IWR had 5 blocking decisions preventing any execution.
 
 ### Self-verification skip
 **Signal:** the agent (you) just claimed "done" without stating what was tested.
 **Nudge (to yourself):** go back and verify. State what you tested, what edge cases you considered, and what remains uncertain. This is CLAUDE.md-enforced.
-**Evidence:** the client onboarding had several "done" claims with obvious problems; bookkeeping had a DLA figure error Peter caught.
+**Evidence:** the client onboarding had several "done" claims with obvious problems; bookkeeping had a figure error the project owner caught.
 
 ### Permission fatigue
-**Signal:** Peter is waving through permission prompts without reading them.
+**Signal:** the project owner is waving through permission prompts without reading them.
 **Nudge:** "You've approved the last N permission requests quickly. Is the safety floor solid enough to run with --dangerously-skip-permissions? If so, we'd move faster."
 **Evidence:** the client-onboarding retro flagged permission-request overhead as a delegation friction source.
 
@@ -35,14 +40,14 @@ Mid-stream checks to catch common delegation drift. Load this when the user says
 **Evidence:** the client onboarding had 11 api commits that could have been ~3 with a batched workflow.
 
 ### Silent assumption in load-bearing output
-**Signal:** agent (you) is producing a load-bearing output — something Peter will sign off on, fund, deploy, or communicate externally without having time to verify independently. Includes third-party messages, strategy docs, forecasts, pricing memos, external copy, weekly summaries that drive decisions, and production code touching billing / auth / user data. At least one factual claim isn't directly sourced from provided context — it's inferred from priors, pulled from memory, or "sounds right".
-**Nudge (to yourself):** stop. Apply the audit protocol at `references/load-bearing-output-audit.md`. Format scales with output size — Assumptions block for short outputs, inline provenance tags on key claims for long documents, required "evidence that would change this" field for recommendations. Run the resolution ladder (re-read context → memory → data queries → second model) before escalating any `[inferred]` or `[unknown]` items to Peter. Default: don't pass up until audit is complete.
+**Signal:** agent (you) is producing a load-bearing output — something the project owner will sign off on, fund, deploy, or communicate externally without having time to verify independently. Includes third-party messages, strategy docs, forecasts, pricing memos, external copy, weekly summaries that drive decisions, and production code touching billing / auth / user data. At least one factual claim isn't directly sourced from provided context — it's inferred from priors, pulled from memory, or "sounds right".
+**Nudge (to yourself):** stop. Apply the audit protocol at `references/load-bearing-output-audit.md`. Format scales with output size — Assumptions block for short outputs, inline provenance tags on key claims for long documents, required "evidence that would change this" field for recommendations. Run the resolution ladder (re-read context → memory → data queries → second model) before escalating any `[inferred]` or `[unknown]` items to the project owner. Default: don't pass up until audit is complete.
 **Why:** fluent prose hides uncertainty. Unlike code, a load-bearing output doesn't fail loudly when wrong — plausible text reads the same whether claims are sourced or guessed. Without this, careful review becomes the bottleneck on non-coding delegation.
-**Evidence:** tax-return reply to accountant (April 2026) contained an unflagged incorrect assumption. IWR Head of Growth design (April 2026) has confident forecasts and strategic consensus claims without provenance distinctions — same class of risk, at strategic scale.
+**Evidence:** a third-party financial reply contained an unflagged incorrect assumption. IWR Head of Growth design (April 2026) has confident forecasts and strategic consensus claims without provenance distinctions — same class of risk, at strategic scale.
 
 ### Premature phase exit
 **Signal:** a phase or checkpoint is about to close on the builder's own say-so — no evaluator has checked the artefact against the original brief or the phase's pre-written exit criteria.
-**Nudge (to yourself):** stop. Run the two evaluator passes from `loop-patterns.md` pattern 2 (brief-fidelity critic + exit-criteria evaluator, different model family where practical) before closing the phase or going to Peter.
+**Nudge (to yourself):** stop. Run the two evaluator passes from `loop-patterns.md` pattern 2 (brief-fidelity critic + exit-criteria evaluator, different model family where practical) before closing the phase or going to the project owner.
 **Evidence:** What the labs say (July 2026) shipped checkpoint 1 with the brief's primer need unserved; the signal (a persona scoring clarity 5/10) existed but the builder triaged it away while self-certifying.
 
 ### Planning-execution gap
@@ -60,4 +65,4 @@ Mid-stream checks to catch common delegation drift. Load this when the user says
 Don't run through all checks every session. Instead:
 1. Skim the signals list at the start of each session
 2. When you notice a signal during work, stop and apply the nudge
-3. If Peter dismisses a nudge, respect that — note it for the retro but don't nag
+3. If the project owner dismisses a nudge, respect that — note it for the retro but don't nag

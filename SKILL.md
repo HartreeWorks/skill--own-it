@@ -1,17 +1,17 @@
 ---
-name: ambitious-delegation
-description: Plan, coach, or review ambitious AI delegation projects. Use when Peter kicks off a project wanting maximum AI autonomy or full ownership, when a delegation feels stuck mid-stream (scope growth, permission fatigue, decision pile-up, mega-chat drift), or to run a post-project delegation retro.
+name: own-it
+description: Plan, coach, or review projects the AI is expected to own. Use when the project owner says "own it", asks the agent to take the lead or operate with maximum autonomy or full ownership, when a delegation feels stuck mid-stream (scope growth, permission fatigue, decision pile-up, mega-chat drift), or to run a post-project delegation retro.
 ---
 
-# Ambitious delegation
+# Own it
 
-Active coaching workflow for projects where Peter wants the AI to operate as autonomously as possible — like briefing a highly competent human colleague, not babysitting an assistant. Grounded in real experiments across four delegation shapes.
+Active coaching workflow for projects where the project owner wants the AI to operate as autonomously as possible — like briefing a highly competent human colleague, not babysitting an assistant. Grounded in real experiments across four delegation shapes.
 
 ## When to invoke
 
-1. **Starting** a new project where Peter wants maximum AI autonomy
+1. **Starting** a new project where the project owner wants maximum AI autonomy
 2. **Mid-stream** when a delegation feels stuck, scope is growing, or the agent keeps asking for permission
-3. **After** an ambitious delegation project completes, to extract learnings
+3. **After** a high-autonomy delegation project completes, to extract learnings
 
 ## Three phases
 
@@ -19,8 +19,8 @@ Active coaching workflow for projects where Peter wants the AI to operate as aut
 
 Load `references/pre-flight-checklist.md`. Two modes:
 
-- **Interactive (default):** walk through the checklist as a conversation with Peter.
-- **Self-serve:** when the brief already answers most checklist questions (e.g. a detailed voice note), or the project's explicit purpose is to maximise autonomy and minimise Peter's time, fill the checklist from the brief without asking. Mark each item **answered** (with the answer and its source in the brief), **defaulted** (gap filled with a stated default), or **needs-Peter** (can't be answered or defaulted safely). Batch the needs-Peter items into one short review rather than asking one at a time. The checklist file has full instructions under "Self-serve mode".
+- **Interactive (default):** walk through the checklist as a conversation with the project owner.
+- **Self-serve:** when the brief already answers most checklist questions (e.g. a detailed voice note), or the project's explicit purpose is to maximise autonomy and minimise the project owner's time, fill the checklist from the brief without asking. Mark each item **answered** (with the answer and its source in the brief), **defaulted** (gap filled with a stated default), or **needs-owner** (can't be answered or defaulted safely). Batch the needs-owner items into one short review rather than asking one at a time. The checklist file has full instructions under "Self-serve mode".
 
 Key areas:
 
@@ -35,11 +35,11 @@ Key areas:
 
 2. **Check the harness** — load `references/harness-checklist.md`:
    - Is self-verification-before-done enabled in CLAUDE.md?
-   - Is the safety floor documented and gaps patched? (See `/Users/ph/Documents/Projects/ai-wow/work/ambitious-delegation/harness/safety-floor.md`)
+   - Is the safety floor documented and gaps patched? If the private safety-floor file exists, inspect it; otherwise use `references/harness-checklist.md` to create a project-local `SAFETY.md`. Do not enable permission bypass until guard coverage has been verified.
    - Is `PROJECT.md` set up from the template?
    - Is Toggl tracking active?
 
-3. **Refine the brief** — load `references/brief-refinement.md`. If the kickoff input is a ramble (voice note, meeting), run the draft-back first — BRIEF.md plus per-phase exit criteria (`loop-patterns.md` pattern 1):
+3. **Refine the brief** — load `references/brief-refinement.md`. Before raising the brief's abstraction, run the problem-framing gate, normally as part of the existing draft-back: separate the desired outcome, evidence, problem or opportunity hypothesis, proposed solution, fixed constraints, credible alternatives, and the agent's authority to vary the requested method. Present the framing and recommendation to the project owner, then wait for confirmation before direction-dependent work. Treat explicit methods and authoritative third-party specifications as binding unless the project owner authorises alternatives. Err towards running the gate; skip it only when the framing and method status are already clear, the work is trivial and reversible, or the project owner explicitly waives it. If the kickoff input is a ramble (voice note, meeting), run the draft-back first — BRIEF.md plus per-phase exit criteria (`loop-patterns.md` pattern 1):
    - Can the brief be higher-level? Suggest more abstract versions.
    - Is there a past project that could serve as a template?
    - Name the "skill-to-spawn" upfront.
@@ -59,13 +59,14 @@ Key areas:
 Load `references/during-project-coaching.md`. Check for common delegation drift:
 
 - **Mega-chat drift** — has this session been running for 3+ hours without a `PROJECT.md` update? Suggest splitting.
-- **Scope growth** — has the work doubled vs original estimate? Pause and re-scope with Peter.
-- **Decision accumulation** — are there 3+ open decisions waiting on Peter? Batch them into a continuation brief with defaults.
+- **Scope growth** — has the work doubled vs original estimate? Pause and re-scope with the project owner.
+- **Frame drift or solution lock-in** — has the agent silently changed the problem, or continued pursuing a proposed solution after evidence undermined its premise? Return to the problem-framing gate before proceeding.
+- **Decision accumulation** — are there 3+ open decisions waiting on the project owner? Batch them into a continuation brief with defaults.
 - **Self-verification skip** — did the agent just claim "done" without stating what it tested? Flag it.
 - **Premature phase exit** — is a phase/checkpoint closing on the builder's own say-so? Require the `loop-patterns.md` pattern-2 evaluator passes first.
-- **Permission fatigue** — is Peter waving through permissions reflexively? Check whether the safety floor covers these and suggest enabling `--dangerously-skip-permissions`.
+- **Permission fatigue** — is the project owner waving through permissions reflexively? Check whether the safety floor covers these and suggest enabling `--dangerously-skip-permissions`.
 - **Drip-fix pattern** — is the agent fixing issues one at a time as discovered rather than batching? Suggest a full review pass first.
-- **Silent assumption in load-bearing output** — is an output Peter will act on without easy verification resting on unsourced claims? Apply `references/load-bearing-output-audit.md` before passing it up.
+- **Silent assumption in load-bearing output** — is an output the project owner will act on without easy verification resting on unsourced claims? Apply `references/load-bearing-output-audit.md` before passing it up.
 - **Planning-execution gap** — 3+ sessions of planning/research with nothing shipped? Implement the lowest-risk item now to break the gap.
 
 ### Phase 3 — Post-project retro (after completion)
@@ -83,7 +84,7 @@ Load `references/post-project-retro.md`. Run the retro:
 Per-shape guidance lives in `references/domains/`. Each file covers: when this shape applies, key success factors, common failure modes, supervision model, assets to extract. Load the right one during pre-flight.
 
 - `domains/structured-checklist.md` — from HartreeWorks accounts (Feb 2026)
-- `domains/bounded-research-execute.md` — from personal finance Q1 (Mar–Apr 2026)
+- `domains/bounded-research-execute.md` — from a high-stakes financial review (Mar–Apr 2026)
 - `domains/open-creative-brief.md` — from a T3A client onboarding (Mar–Apr 2026)
 - `domains/autonomous-employee.md` — from IWR Head of Growth (Mar–Apr 2026)
 
@@ -98,13 +99,13 @@ New shapes should be added as new domain files when they emerge.
 - `references/post-project-retro.md` — retro template
 - `references/brief-refinement.md` — patterns for raising brief abstraction
 - `references/harness-checklist.md` — safety floor, permissions, verification
-- `references/load-bearing-output-audit.md` — audit protocol for outputs Peter will act on without easy verification
+- `references/load-bearing-output-audit.md` — audit protocol for outputs the project owner will act on without easy verification
 - `references/multi-model-critique-checkpoints.md` — when second-model critique helps vs causes zig-zagging
 - `references/loop-patterns.md` — loop-workflow discipline at project scale: brief draft-back, phase-gate evaluator passes, loop-vs-checkpoint triage, production-loop guardrails
 
 ## Takeaways document
 
-The evergreen wisdom doc lives at `/Users/ph/Documents/Projects/ai-wow/work/ambitious-delegation/takeaways.md`. It should grow sharper with each experiment, not just longer. Patterns need evidence from 2+ experiments before promotion to "durable". This skill is grounded in that document; read it before the first pre-flight. If that file doesn't exist (e.g. a fresh install of this skill), create an empty takeaways doc in your own projects area and use that path instead — the skill's compounding loop depends on having one.
+The evergreen wisdom doc lives at `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/takeaways.md`. It should grow sharper with each experiment, not just longer. Patterns need evidence from 2+ experiments before promotion to "durable". This skill is grounded in that document; read it before the first pre-flight. If that file doesn't exist (e.g. a fresh install of this skill), create an empty takeaways doc in your own projects area and use that path instead — the skill's compounding loop depends on having one.
 
 ## At the end of every phase
 

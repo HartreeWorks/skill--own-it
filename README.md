@@ -1,6 +1,6 @@
-# Ambitious delegation
+# Own it
 
-A Claude Code skill for planning, coaching, and reviewing ambitious AI delegation projects — kickoff pre-flights for maximum-autonomy projects, mid-stream drift coaching (scope growth, permission fatigue, decision pile-up, mega-chat drift), and post-project retros.
+A Claude Code skill for planning, coaching, and reviewing high-autonomy AI projects — kickoff pre-flights, mid-stream drift coaching (scope growth, permission fatigue, decision pile-up, mega-chat drift), and post-project retros.
 
 ## Documentation
 
@@ -14,13 +14,13 @@ This skill was written for its author's setup, so it names some personal tooling
 - **Scheduled execution** (hermes cron) → cron, launchd, scheduled cloud agents
 - **Second-model critique** (`codex:rescue`, `ask-many-models`, `best-of-n`) → any way of querying a different model family
 - **Annotation tooling** (Lavish, Roughdraft) → any way of commenting on a draft artefact
-- **Takeaways doc and templates** (paths under `/Users/ph/...`) → create your own takeaways doc and PROJECT.md template; SKILL.md explains the fallback
+- **Takeaways doc and templates** (paths under `$HOME/...`) → create your own takeaways doc and PROJECT.md template; SKILL.md explains the fallback
 
 ## Installation
 
 ```bash
 # Run install
-npx skills add HartreeWorks/skill--ambitious-delegation
+npx skills add HartreeWorks/skill--own-it
 
 # When asked "Which agents do you want to install to?", select "Claude Code"
 # in addition to the default "Universal" list.

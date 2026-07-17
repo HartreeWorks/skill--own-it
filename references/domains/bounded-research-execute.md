@@ -1,6 +1,6 @@
 # Domain: bounded research-then-execute
 
-**Source experiment:** Personal finance review Q1 2026. Full retro at `/Users/ph/Documents/Projects/ai-wow/work/ambitious-delegation/personal-finance-q1-2026/retro.md`.
+**Source experiment:** a high-stakes financial review (2026).
 
 ## When this shape applies
 
@@ -16,14 +16,14 @@ Clear initial deliverable (quarterly review, market analysis, one-shot audit), a
 
 ## Supervision model
 
-Medium: ~5–6 hours of human time for ~30 hours of output (roughly 5:1). The research phase is largely autonomous; the execution phase pulls Peter in for specific decisions and manual actions.
+Medium: ~5–6 hours of human time for ~30 hours of output (roughly 5:1). The research phase is largely autonomous; the execution phase pulls the project owner in for specific decisions and manual actions.
 
 ## Common failure modes
 
-1. **"Bounded brief that grew tentacles."** A well-scoped task discovers something that changes the scope dramatically. The options windfall turned a 4-session review into a 44-session project. The fix: explicit scope-growth checkpoint when session count doubles.
+1. **"Bounded brief that grew tentacles."** A well-scoped task discovers something that changes the scope dramatically. A new high-stakes issue turned a 4-session review into a 44-session project. The fix: explicit scope-growth checkpoint when session count doubles.
 2. **No sensitive-data convention.** Financial figures, account details, and position data were stored in plaintext without a policy on what gets committed, what stays local, what gets redacted. Declare this during pre-flight.
 3. **Multi-currency / multi-format complexity.** Cross-platform data consolidation with different reporting currencies, date formats, and schema conventions creates ongoing friction. Budget time for this and don't treat FX as an afterthought.
-4. **Human bottleneck on execution.** The agent can plan but often can't act — trades, bank transfers, platform logins all need Peter. Day-by-day execution specs help but don't eliminate the wait.
+4. **Human bottleneck on execution.** The agent can plan but often can't act — trades, bank transfers, platform logins all need the project owner. Day-by-day execution specs help but don't eliminate the wait.
 5. **Session fragmentation.** 44 sessions for a single review is excessive. Consider longer, less frequent sessions or a clearer session-planning convention.
 
 ## Assets to watch for
@@ -32,7 +32,7 @@ Medium: ~5–6 hours of human time for ~30 hours of output (roughly 5:1). The re
 - Viewer/dashboard code — always extract into a reusable tool
 - Multi-LLM research folder structure — the `prompt.md → individual/ → results.md` pattern
 - Execution specs (day-by-day plans with scenario branches)
-- Skills spawned during the project (finance: `quarterly-finance-review` skill)
+- Skills spawned during the project (for example, a reusable financial-review skill)
 - Decision plans (can become templates for future decisions of the same type)
 
 ## Time leverage ratio

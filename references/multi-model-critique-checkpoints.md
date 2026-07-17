@@ -5,7 +5,7 @@ When to get a second opinion from another model — via the `codex:rescue` skill
 ## The case for second opinions
 
 Two experiments used multi-model consensus successfully:
-- **Finance Q1**: 7 models queried on a stock-options sell strategy. Convergence (all recommended selling 50–80% of the position) gave confidence on a high-stakes decision.
+- **Financial review**: 7 models evaluated an asset-reduction strategy. Convergence across the models increased confidence in a high-stakes decision.
 - **IWR strategy**: 7-model AMM produced growth strategy with unusual consensus across pillars.
 
 Both used the **ensemble pattern**: identical prompts → individual responses → aggregated results. This is structurally different from asking a single second model "what do you think?" — it's statistical, not conversational.
@@ -23,7 +23,7 @@ Both used the **ensemble pattern**: identical prompts → individual responses �
 ### Never
 5. **Continuously during normal work** — this causes zig-zagging. Confidence without alternatives is a smell, but alternatives without convergence is worse. Distinguish this from **criteria-checking evaluator passes** (brief-fidelity critic, exit-criteria evaluation): those verify pre-written conditions rather than solicit open-ended opinions, and run at every phase gate under `loop-patterns.md` pattern 2 without causing zig-zag. Checkpoint 2 above is largely subsumed by the brief-fidelity critic.
 6. **For aesthetic or style disagreements** — the second model's style preference isn't better, just different. You lose coherence without gaining quality.
-7. **As an authority override** — if the second model disagrees, that's data, not a verdict. Peter (or the primary agent) still decides.
+7. **As an authority override** — if the second model disagrees, that's data, not a verdict. The project owner (or the primary agent) still decides.
 
 ## How to implement
 
