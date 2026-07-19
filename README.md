@@ -21,12 +21,7 @@ This skill was written for its author's setup, so it names some personal tooling
 ```bash
 # Run install
 npx skills add HartreeWorks/skill--own-it
-
-# When asked "Which agents do you want to install to?", select "Claude Code"
-# in addition to the default "Universal" list.
 ```
-
-If you get "command not found", [install Node](https://github.com/HartreeWorks/skills/blob/main/how-to-install-node.md) then try again.
 
 ## About
 
