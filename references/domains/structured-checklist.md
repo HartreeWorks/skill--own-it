@@ -1,6 +1,6 @@
 # Domain: structured checklist
 
-**Source experiment:** HartreeWorks accounts (Feb 2026). Full retro at `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/hartreeworks-accounts/retro.md`.
+**Source experiment:** HartreeWorks accounts (Feb 2026). Full retro at `$HOME/Projects/ai-wow/work/ambitious-delegation/hartreeworks-accounts/retro.md`.
 
 ## When this shape applies
 

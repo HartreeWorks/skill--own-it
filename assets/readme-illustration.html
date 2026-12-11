@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:'Public Sans',sans-serif;background:#f5f5f4;color:#1c1917;padding:32px;width:1100px}
+.prompt{background:#fff;border:1px solid #e7e5e4;border-radius:12px;padding:14px 18px;font-size:16px;margin-bottom:16px}
+.prompt b{color:#0f766e;font-weight:600}
+.card{background:#fff;border:1px solid #e7e5e4;border-radius:12px;padding:22px 26px}
+h1{font-size:20px;font-weight:700}
+.meta{font-size:14px;margin:4px 0 18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
+.stat{background:#f0fdfa;border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:24px;color:#0f766e}
+.stat span{font-size:14px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+h2{font-size:15px;font-weight:700;margin-bottom:8px}
+ol{padding-left:20px;font-size:14px;line-height:1.45;display:grid;gap:8px}
+</style></head><body>
+<div class="prompt"><b>You:</b> The redesign shipped. Run the post-project retro.</div>
+<div class="card">
+<h1>Retro: podcast app redesign and review-fix programme</h1>
+<p class="meta">4 days · open creative brief that turned into structured execution · top model orchestrating ~20 cheaper implementer agents</p>
+<div class="stats">
+<div class="stat"><b>3–4 h</b><span>owner's active time</span></div>
+<div class="stat"><b>40–70 h</b><span>manual equivalent, estimated</span></div>
+<div class="stat"><b>12–20 : 1</b><span>time-saved ratio</span></div>
+</div>
+<div class="cols">
+<div><h2>What worked</h2><ol>
+<li>Decisions as annotations on generated wireframes: 20 comments steered 8 build phases.</li>
+<li>Parallel agents in file-disjoint waves: 19 clean commits, no merge conflicts.</li></ol></div>
+<div><h2>What didn't</h2><ol>
+<li>Agents verified with tests only; the owner caught 9 visual defects by eye.</li>
+<li>A dev command was silently pointed at production and crashed the live app; recovered in 20 minutes.</li></ol></div>
+<div><h2>Durable patterns (candidates)</h2><ol>
+<li>Verify output in the medium it ships in: screenshots for UI.</li>
+<li>Confirm the CLI's resolved environment before running anything that mutates.</li></ol></div>
+</div></div>
+</body></html>

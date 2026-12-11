@@ -9,7 +9,7 @@ Run this after completing a high-autonomy delegation project. Goal: extract dura
 
 ## Retro structure
 
-Write to `<project-root>/retro.md`. If the legacy `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/<project-slug>/` workspace exists, it may remain the project root; otherwise use the current project folder or another projects area owned by the project owner.
+Write to `<project-root>/retro.md`. If the legacy `$HOME/Projects/ai-wow/work/ambitious-delegation/<project-slug>/` workspace exists, it may remain the project root; otherwise use the current project folder or another projects area owned by the project owner.
 
 ### Required sections
 

@@ -1,11 +1,32 @@
 ---
 name: own-it
-description: Plan, coach, or review projects the AI is expected to own. Use when the project owner says "own it", asks the agent to take the lead or operate with maximum autonomy or full ownership, when a delegation feels stuck mid-stream (scope growth, permission fatigue, decision pile-up, mega-chat drift), or to run a post-project delegation retro.
+description: Lead, plan, unblock, or review projects delegated to the AI with explicit ownership or maximum autonomy; also use for stuck delegations and ownership retrospectives.
 ---
 
 # Own it
 
 Active coaching workflow for projects where the project owner wants the AI to operate as autonomously as possible — like briefing a highly competent human colleague, not babysitting an assistant. Grounded in real experiments across four delegation shapes.
+
+## Before starting: check for updates
+
+If `scripts/check-update.sh` exists in this skill's folder, run
+`bash <this skill's folder>/scripts/check-update.sh` from the user's project
+folder. It checks at most once a day and prints nothing when the skill is
+current.
+
+- **It reports an update:** run it with `--diff` and read the code changes.
+  Show the user the release notes and a short summary of the changes, flagging
+  anything the notes do not explain. Ask whether to update now, update now and
+  automatically from now on, or not now. For the first run it with `--apply`;
+  for the second run it with `--enable-auto`, then `--apply`; for the third
+  carry on.
+- **It reports an automatic update:** run it with `--diff` and read the
+  changes. If they match the release notes and do nothing risky, run it with
+  `--apply` and tell the user in one line. Otherwise show the user your
+  concerns and ask.
+- **After `--apply` succeeds:** re-read this SKILL.md before continuing.
+- **It reports a migration conflict:** show the user the conflicting files
+  and wait for them to choose which version to keep.
 
 ## When to invoke
 
@@ -105,7 +126,7 @@ New shapes should be added as new domain files when they emerge.
 
 ## Takeaways document
 
-The evergreen wisdom doc lives at `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/takeaways.md`. It should grow sharper with each experiment, not just longer. Patterns need evidence from 2+ experiments before promotion to "durable". This skill is grounded in that document; read it before the first pre-flight. If that file doesn't exist (e.g. a fresh install of this skill), create an empty takeaways doc in your own projects area and use that path instead — the skill's compounding loop depends on having one.
+The evergreen wisdom doc lives at `$HOME/Projects/ai-wow/work/ambitious-delegation/takeaways.md`. It should grow sharper with each experiment, not just longer. Patterns need evidence from 2+ experiments before promotion to "durable". This skill is grounded in that document; read it before the first pre-flight. If that file doesn't exist (e.g. a fresh install of this skill), create an empty takeaways doc in your own projects area and use that path instead — the skill's compounding loop depends on having one.
 
 ## At the end of every phase
 

@@ -9,10 +9,12 @@ Two modes. Pick one at the start and say which is being used.
 1. Fill every checklist item from the brief without asking. Mark each item:
    - **answered** — the brief covers it; quote or paraphrase the answer and note where it came from
    - **defaulted** — the brief is silent; fill with a stated default the agent is confident the project owner would accept
-   - **needs-owner** — can't be answered or safely defaulted (typically: scope of authority for external actions, spend limits, anything irreversible)
+   - **needs-owner** — can't be answered or safely defaulted (typically: scope of authority for external actions, spend limits, anything irreversible, credentials or accounts the agent cannot obtain, and device or permission gates that require the project owner's presence)
 2. Write the filled checklist as a pre-flight document in the project folder.
 3. Batch all needs-owner items into one short review (target: 10–15 minutes of the project owner's time), each with a recommended default and a "silence means default" deadline where appropriate.
 4. Do not block on the review for items where work can proceed safely — start the answered/defaulted work immediately and fold in the project owner's responses when they arrive.
+
+**Owner-presence rule:** before telling the project owner they can leave, dry-run the full operational access path. Identify every plausible owner-only gate: permission dialogues, credentials or API keys, account creation or login, connected hardware, USB debugging, unlock/wake state, and access that may expire when a device sleeps or a session locks. Batch those gates into the needs-owner review and complete them while the owner is present. If a gate cannot be exercised yet, explicitly agree how the dependency will remain available and how the owner will be reached. A clear outcome brief is not evidence that the execution environment is ready.
 
 The problem-framing gate in section 3 is the exception to item 4: do not begin direction-dependent work until the project owner confirms the framing. Only the bounded invariant-work queue defined in `brief-refinement.md` may continue while waiting.
 
@@ -36,10 +38,11 @@ Ask: "Which of these best describes this project?"
 Check each:
 
 - [ ] **Self-verification convention** active in CLAUDE.md?
-- [ ] **Safety floor** documented for this work context? Use `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/harness/safety-floor.md` when it exists; otherwise create a project-local `SAFETY.md` from `harness-checklist.md`. If this is a new context (not T3A, Xero, finance, IWR), define "production" now. Keep normal permission mode until concrete guard coverage is verified.
-- [ ] **`PROJECT.md`** created from template? Use `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/PROJECT-md-template.md` when it exists; otherwise create the file directly. Four sections: Goal / Current state / Next up / Waiting on.
+- [ ] **Safety floor** documented for this work context? Use `$HOME/Projects/ai-wow/work/ambitious-delegation/harness/safety-floor.md` when it exists; otherwise create a project-local `SAFETY.md` from `harness-checklist.md`. If this is a new context (not T3A, Xero, finance, IWR), define "production" now. Keep normal permission mode until concrete guard coverage is verified.
+- [ ] **`PROJECT.md`** created from template? Use `$HOME/Projects/ai-wow/work/ambitious-delegation/PROJECT-md-template.md` when it exists; otherwise create the file directly. Four sections: Goal / Current state / Next up / Waiting on.
 - [ ] **Toggl tracking** active? Tag set for this project?
 - [ ] **Permission mode** decided? Use normal permission mode until the safety-floor checks and concrete guard coverage pass. Only then consider Claude Code auto mode, Codex `-a never`, or `--dangerously-bypass-approvals-and-sandbox`.
+- [ ] **Owner-presence dependencies** exercised end to end? List permissions, credentials, accounts, connected devices, unlock/wake requirements and session-expiry risks. Complete the owner-only interactions now; for a device task, verify the actual tool can see and control the device before the owner leaves, and arrange how it will stay connected and awake for the expected run.
 - [ ] **Load-bearing output audit?** If this project produces outputs the project owner will sign off on, fund, deploy, or communicate externally without easy verification — third-party messages, strategy docs, forecasts, pricing memos, external copy, production code touching billing — agree the audit protocol upfront. See `references/load-bearing-output-audit.md` for the full protocol (Assumptions block for short outputs, inline provenance tags for long documents, required "evidence that would change this" field for recommendations, resolution ladder before escalating to the project owner, adversarial-review checkpoints for strategic pivots / pricing / external copy / billing code).
 
 ## 3. Brief level

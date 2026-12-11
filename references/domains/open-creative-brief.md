@@ -1,6 +1,6 @@
 # Domain: open creative brief
 
-**Source experiments:** a T3A client onboarding (Mar–Apr 2026, Opus 4.7 era) and Podcatcher redesign (Jul 2026, Fable 5 + Opus 4.8 subagents). Retros in `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/` (the T3A onboarding and `podcatcher-redesign` project folders).
+**Source experiments:** a T3A client onboarding (Mar–Apr 2026, Opus 4.7 era), Podcatcher redesign (Jul 2026, Fable 5 + Opus 4.8 subagents), and Take a Nap Android app (Jul 2026, GPT-5/Codex desktop). Retros in `$HOME/Projects/ai-wow/work/ambitious-delegation/` (the T3A onboarding and `podcatcher-redesign` project folders); the Take a Nap retro is private.
 
 ## When this shape applies
 
@@ -15,6 +15,7 @@
 5. **Automated diffing for first-pass triage.** When the human is currently the first defect detector (proof-listening, visual comparison, manual review), build a cheap automated detector. Even 60% accuracy is a huge win. Podcatcher's version: the `visual-review` skill (screenshot matrix + alignment checklist) — after its adoption mid-project, human-found visual defects dropped from 9 per pass to 0.
 6. **Generate the spec, then annotate it (Podcatcher).** For creative briefs, produce a concrete artefact (high-fidelity wireframes, a findings report) *before* implementation, and collect the human's decisions as in-situ annotations (Lavish/Roughdraft). Rejections cost nothing pre-build; 20 annotations steered 8 implementation phases.
 7. **Orchestrator/implementer split (Podcatcher).** Top-tier model audits, plans, routes, reviews and commits; implementation runs on the cheaper strong model in file-disjoint parallel waves, each wave committed on landing. Quality held across ~20 subagents with no merge conflicts.
+8. **Access-path dry run before the hands-off phase (Take a Nap).** A crisp product brief can still conceal owner-only execution gates. Exercise the real path—permissions, credentials, accounts, hardware connection, unlock/wake state and expected session longevity—while the project owner is present. Do not infer operational readiness from brief quality.
 
 ## Supervision model
 
@@ -27,6 +28,7 @@ The client onboarding (Opus 4.7 era): ~15–20 hours active for ~10 hours saved 
 3. **Tracking decay.** When the AI leads, the project owner's own time-tracking habits decay. Toggl was abandoned during the onboarding. Manual tracking discipline needed.
 4. **Over-inclusive deliverables.** The 74-name pronunciation list was too long; only 10–15 needed review. Always split easy/hard.
 5. **Context-window auto-compact mid-project.** Happened on day 3 of the onboarding mega-session. Some nuance was lost. Don't rely on one session across multiple days.
+6. **Brief clarity mistaken for operational readiness.** Take a Nap had a complete outcome brief, but the agent started before batching USB-debugging approval, DND special access and the plan for keeping the Pixel connected, awake and unlocked. The build completed, but physical installation stalled until the owner returned. Treat owner-presence dependencies as a separate pre-flight dimension.
 
 ## Assets to watch for
 

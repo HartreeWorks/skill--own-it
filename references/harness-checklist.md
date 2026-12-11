@@ -9,7 +9,7 @@ Quick verification that the delegation infrastructure is in place. Run during pr
 
 ## Safety floor
 
-If `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/harness/safety-floor.md` exists, use it as the detailed analysis. On other installations, create a project-local `SAFETY.md` from the checks below. The private file is optional, not a prerequisite.
+If `$HOME/Projects/ai-wow/work/ambitious-delegation/harness/safety-floor.md` exists, use it as the detailed analysis. On other installations, create a project-local `SAFETY.md` from the checks below. The private file is optional, not a prerequisite.
 
 For the current project's work context:
 
@@ -33,7 +33,7 @@ If there are known gaps:
 
 ## PROJECT.md
 
-- [ ] Created from `$HOME/Documents/Projects/ai-wow/work/ambitious-delegation/PROJECT-md-template.md` when that file exists; otherwise create it directly with the four sections below
+- [ ] Created from `$HOME/Projects/ai-wow/work/ambitious-delegation/PROJECT-md-template.md` when that file exists; otherwise create it directly with the four sections below
 - [ ] Four sections present: Goal / Current state / Next up / Waiting on
 - [ ] The project owner has written the Goal section (the AI should never author this from scratch)
 
