@@ -72,6 +72,8 @@ Ask:
 - "How many hours do you expect to spend on this?" (Anchor for scope-growth checkpoint.)
 - "What's the scope-growth threshold? When should the agent pause and re-scope?" (Default: when session count doubles.)
 
+Answer the before-building questions in `end-to-end-ownership.md` and allocate its before-calling-it-done criteria to the phases responsible for them; the project closes only when the outcome has **landed**. Infer who must be told, and what may be deployed or sent without asking, from the brief and existing instructions; batch only the unresolved questions into the needs-owner review.
+
 ## 5. Decision interface
 
 For multi-day projects:

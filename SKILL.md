@@ -65,6 +65,7 @@ Key areas:
    - Is there a past project that could serve as a template?
    - Name the "skill-to-spawn" upfront.
    - Define success criteria and scope-growth threshold.
+   - Think the work through end to end — edge cases, failures, data, verification plan, who needs to hear — per `references/end-to-end-ownership.md`. Allocate its completion criteria to the phases; the project is done when the outcome has **landed**.
 
 4. **Set up decision interface** — if this is a multi-day project:
    - How will decisions be batched? (Continuation-brief pattern with defaults + deadlines)
@@ -72,7 +73,7 @@ Key areas:
    - What decisions can the agent make without asking?
 
 5. **Multi-model checkpoints** — load `references/multi-model-critique-checkpoints.md`:
-   - Identify 2–3 explicit moments where a second-model critique (`codex:rescue`, `ask-many-models`, `best-of-n`) should fire
+   - Identify 2–3 explicit moments where a second-model critique (`codex:rescue`, `ask-many-models`, `ensemble`) should fire
    - Don't set up continuous critique; pick architectural and pre-commit checkpoints only
 
 ### Phase 2 — Mid-stream coaching (during project)
@@ -84,6 +85,7 @@ Load `references/during-project-coaching.md`. Check for common delegation drift:
 - **Frame drift or solution lock-in** — has the agent silently changed the problem, or continued pursuing a proposed solution after evidence undermined its premise? Return to the problem-framing gate before proceeding.
 - **Decision accumulation** — are there 3+ open decisions waiting on the project owner? Batch them into a continuation brief with defaults.
 - **Self-verification skip** — did the agent just claim "done" without stating what it tested? Flag it.
+- **Stopping at merge** — is the agent calling work done at commit, PR or draft, while delivery, verification, communication or follow-up remains unresolved? Apply `references/end-to-end-ownership.md`.
 - **Premature phase exit** — is a phase/checkpoint closing on the builder's own say-so? Require the `loop-patterns.md` pattern-2 evaluator passes first.
 - **Permission fatigue** — is the project owner waving through permissions reflexively? Check whether the safety floor covers these and suggest enabling `--dangerously-skip-permissions`.
 - **Drip-fix pattern** — is the agent fixing issues one at a time as discovered rather than batching? Suggest a full review pass first.
@@ -119,6 +121,7 @@ New shapes should be added as new domain files when they emerge.
 - `references/during-project-coaching.md` — mid-stream nudges
 - `references/post-project-retro.md` — retro template
 - `references/brief-refinement.md` — patterns for raising brief abstraction
+- `references/end-to-end-ownership.md` — what owning a problem covers, from pre-build think-through to landed and followed up
 - `references/harness-checklist.md` — safety floor, permissions, verification
 - `references/load-bearing-output-audit.md` — audit protocol for outputs the project owner will act on without easy verification
 - `references/multi-model-critique-checkpoints.md` — when second-model critique helps vs causes zig-zagging

@@ -1,6 +1,6 @@
 # Multi-model critique checkpoints
 
-When to get a second opinion from another model — via the `codex:rescue` skill/agent, `ask-many-models`, `best-of-n`, or a direct model call — and when not to.
+When to get a second opinion from another model — via the `codex:rescue` skill/agent, `ask-many-models`, `ensemble`, or a direct model call — and when not to.
 
 ## The case for second opinions
 

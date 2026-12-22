@@ -29,6 +29,11 @@ Mid-stream checks to catch common delegation drift. Load this when the user says
 **Nudge (to yourself):** go back and verify. State what you tested, what edge cases you considered, and what remains uncertain. This is CLAUDE.md-enforced.
 **Evidence:** the client onboarding had several "done" claims with obvious problems; bookkeeping had a figure error the project owner caught.
 
+### Stopping at merge
+**Signal:** the agent (you) is about to report "done" at commit, PR, local build or draft, while delivery to its destination, verification there, communication to the people who need to know, or a follow-up check remains unresolved.
+**Nudge (to yourself):** finish the "Before calling it done" list in `references/end-to-end-ownership.md`. Where a step needs the project owner (a deploy approval, sending an announcement), put the exact request in the handoff and keep the item open.
+**Why:** ownership ends when the project owner doesn't have to think about it again. Unlanded work hands them a remainder they may not know exists.
+
 ### Permission fatigue
 **Signal:** the project owner is waving through permission prompts without reading them.
 **Nudge:** "You've approved the last N permission requests quickly. Is the safety floor solid enough to run with --dangerously-skip-permissions? If so, we'd move faster."

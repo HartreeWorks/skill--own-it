@@ -78,7 +78,7 @@ Multi-model adversarial review fires at specific checkpoints, not continuously (
 
 - Before any ad copy or external landing page goes live
 
-Use a sharpened prompt, not generic review: *"Find the claim in this document that has the weakest evidentiary support. What would you need to see to believe it?"* Existing tools: the `codex:rescue` skill/agent, `ask-many-models`, `best-of-n`.
+Use a sharpened prompt, not generic review: *"Find the claim in this document that has the weakest evidentiary support. What would you need to see to believe it?"* Existing tools: the `codex:rescue` skill/agent, `ask-many-models`, `ensemble`.
 
 ## Calibration feedback loop
 
